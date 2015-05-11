@@ -14,7 +14,7 @@ OdtPHP allows you to replace tags from your OpenOffice template by text content 
 
 These examples show how to use features of odtPHP. most of these tutorials are accessible directly within the archive of the library.
 
-* Tutorial 1 : [Minimal example - simple variables replacements](https://github.com/)
+* Tutorial 1 : [Minimal example - simple variables replacements](Minimal-example---simple-variables-replacements)
 * Tutorial 2 : [Insert an image in the document](https://github.com/)
 * Tutorial 3 : [Repeat a part of the document (Segment)](https://github.com/)
 * Tutorial 4 : [Imbricate several segments](https://github.com/)
