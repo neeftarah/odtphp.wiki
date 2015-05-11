@@ -1,6 +1,6 @@
 This tutorial purpose is to show how to repeat a part of your template with segments. We will see in this example how to display a list of articles in our final OpenOffice document.
 
-The PHP code
+## The PHP code
 
 ```php
 <?php
