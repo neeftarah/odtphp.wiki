@@ -1,7 +1,4 @@
-# Tutorial 1 : minimal example - simple variables replacements
-
 The purpose of this tutorial is to show you the basic feature of odtPHP : simple variables replacement.
-
 
 ## The PHP code
 
